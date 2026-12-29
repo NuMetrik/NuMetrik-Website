@@ -151,7 +151,10 @@ p  { color: var(--muted); }
   border: 2px solid transparent;
 }
 .btn:hover { opacity: .85; transform: translateY(-1px); }
-.btn--primary { background: var(--gold); color: var(--dark); }
+.btn--primary { background: transparent; color: var(--gold); border-color: var(--gold); }
+.btn--primary:hover { background: var(--gold); color: var(--dark); opacity: 1; }
+.form .btn--primary { background: var(--dark); color: var(--cream); border-color: var(--dark); }
+.form .btn--primary:hover { background: var(--gold); color: var(--dark); border-color: var(--gold); }
 .btn--outline  { border-color: var(--cream); color: var(--cream); }
 .btn--outline-dark { border-color: var(--dark); color: var(--dark); }
 .btn--dark     { background: var(--dark); color: var(--cream); }
@@ -206,7 +209,7 @@ p  { color: var(--muted); }
 }
 .nav__link-plain:hover { color: var(--cream); }
 .nav__cta { margin-left: .4rem; white-space: nowrap; }
-.nav__links .nav__cta,
+.nav__links .nav__cta { color: var(--gold); }
 .nav__links .nav__cta:hover { color: var(--dark); }
 
 /* hamburger */
