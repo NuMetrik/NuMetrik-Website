@@ -342,10 +342,10 @@ p  { color: var(--muted); }
 .card:hover { box-shadow: 0 6px 24px rgba(12,31,44,.1); transform: translateY(-2px); }
 .card--panel:hover { box-shadow: none; transform: none; }
 .card--panel { padding: 1.5rem 1.75rem; }
-.card--panel .cards { margin-top: .5rem; gap: 1rem; }
+.card--panel .cards { margin-top: 0; gap: 1rem; }
 .card--panel .card { padding: 1rem 1.25rem; display: flex; align-items: center; min-height: 4.25rem; }
 .card--panel .card h3 { margin: 0; font-size: 1rem; line-height: 1.35; }
-.card--panel > .card__status { margin-bottom: .5rem; }
+.card--panel > .card__status { display: block; width: fit-content; margin-bottom: .75rem; }
 .card--panel > p { margin-bottom: 0; }
 .card--panel-current { border-top: 2px solid #3f7d5c; }
 .card__status--current { background: #3f7d5c; color: #fff; font-weight: 800; letter-spacing: .13em; }
