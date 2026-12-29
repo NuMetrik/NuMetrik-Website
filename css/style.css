@@ -323,7 +323,7 @@ p  { color: var(--muted); }
 }
 .page-hero .eyebrow { color: var(--gold); }
 .page-hero h1 { margin-top: .5rem; max-width: 760px; }
-.page-hero p { color: #a0b8c8; max-width: 580px; margin-top: .75rem; }
+.page-hero p { color: #a0b8c8; max-width: 720px; margin-top: .75rem; }
 
 /* ---- Card Grid ------------------------------------------- */
 .cards {
