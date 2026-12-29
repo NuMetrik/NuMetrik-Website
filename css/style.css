@@ -340,6 +340,9 @@ p  { color: var(--muted); }
   transition: box-shadow .2s, transform .2s;
 }
 .card:hover { box-shadow: 0 6px 24px rgba(12,31,44,.1); transform: translateY(-2px); }
+.card--panel:hover { box-shadow: none; transform: none; }
+.card--panel-current { border-top: 2px solid #3f7d5c; }
+.card__status--current { background: #3f7d5c; color: #fff; font-weight: 800; letter-spacing: .13em; }
 .card__icon {
   width: 40px; height: 40px;
   background: var(--gold);
