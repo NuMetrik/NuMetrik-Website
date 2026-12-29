@@ -474,6 +474,7 @@ p  { color: var(--muted); }
 .footer__brand .nav__logo { font-size: 1rem; }
 .footer__brand .nav__logo img { height: 48px; }
 .footer__brand p { margin-top: .5rem; max-width: 260px; font-size: .82rem; }
+.footer__legal { font-size: .8rem; color: #a0b8c8; margin-top: 1.5rem; }
 .footer__links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .footer__links a { color: #a0b8c8; transition: color .15s; }
 .footer__links a:hover { color: var(--cream); }
